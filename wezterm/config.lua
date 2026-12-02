@@ -36,7 +36,8 @@ config.inactive_pane_hsb = {
 config.background = {
 	{
 		source = {
-			File = wezterm.home_dir .. "/.config/wezterm/dark-desert.jpg",
+			-- File = wezterm.home_dir .. "/.config/wezterm/dark-desert.jpg",
+			File = wezterm.home_dir .. "/.config/wezterm/synth.jpg",
 		},
 		hsb = {
 			hue = 1.0,
@@ -50,7 +51,7 @@ config.background = {
 		},
 		width = "100%",
 		height = "100%",
-		opacity = 0.7,
+		opacity = 0.35,
 	},
 }
 config.window_background_opacity = 0
